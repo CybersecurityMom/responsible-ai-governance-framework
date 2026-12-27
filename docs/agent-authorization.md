@@ -1,6 +1,6 @@
 # Authorization and agent boundaries
 
-**AQ’S CORNER LLC | Responsible AI Governance & Evidence Integrity Framework — Version 2.0 (release candidate)**  
+**AQ’S CORNER LLC | Responsible AI Governance & Evidence Integrity Framework — Version 2.0**  
 Developed by Aqueelah Emanuel · [aqscorner.com](https://aqscorner.com) · CC BY 4.0 (see repository LICENSE and NOTICE.md)
 
 An AI assistant that only drafts text is different from an AI agent that can send messages, modify records, approve requests or deploy code. An agent needs a gate that checks permission before it acts, not simply a prompt reminding it to behave.

@@ -1,6 +1,6 @@
 # Evidence integrity: what do we actually know?
 
-**AQ’S CORNER LLC | Responsible AI Governance & Evidence Integrity Framework — Version 2.0 (release candidate)**  
+**AQ’S CORNER LLC | Responsible AI Governance & Evidence Integrity Framework — Version 2.0**  
 Developed by Aqueelah Emanuel · [aqscorner.com](https://aqscorner.com) · CC BY 4.0 (see repository LICENSE and NOTICE.md)
 
 Imagine someone says a door is locked. Seeing the door shut is one observation. Checking the lock is another. Saying it is locked without checking is not proof.

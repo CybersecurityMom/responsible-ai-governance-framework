@@ -1,6 +1,6 @@
 # Technical lab: can an action exceed its approval?
 
-**AQ’S CORNER LLC | Responsible AI Governance & Evidence Integrity Framework — Version 2.0 (release candidate)**  
+**AQ’S CORNER LLC | Responsible AI Governance & Evidence Integrity Framework — Version 2.0**  
 Developed by Aqueelah Emanuel · [aqscorner.com](https://aqscorner.com) · CC BY 4.0 (see repository LICENSE and NOTICE.md)
 
 This independently created teaching exercise checks the idea in AQC-AUT-03/04 and AQC-EVA-03. Imagine a staff member approves publishing a corrected fictional record to a restricted portal. The application must not use that approval for a different action, record, destination, audience, content, or time. It also must not repeat the action twice or use an outdated record.

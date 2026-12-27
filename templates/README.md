@@ -1,6 +1,6 @@
 # Implementation templates
 
-**AQ’S CORNER LLC | Responsible AI Governance & Evidence Integrity Framework — Version 2.0 (release candidate)**  
+**AQ’S CORNER LLC | Responsible AI Governance & Evidence Integrity Framework — Version 2.0**  
 Developed by Aqueelah Emanuel · [aqscorner.com](https://aqscorner.com) · CC BY 4.0 (see repository LICENSE and NOTICE.md)
 
 Copy these templates to an approved organizational location, one set per use case. CSV files open in ordinary spreadsheet tools. They are simple structured records rather than scoring calculators. Use stable IDs and link records; store confidential evidence separately. Example IDs: UC-001, R-001, AQC-AUT-03, T-001, E-001, I-001, D-001, M-001.

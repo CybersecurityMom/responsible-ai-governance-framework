@@ -1,6 +1,6 @@
 # NIST AI RMF crosswalk — function-level mapping
 
-**AQ’S CORNER LLC | Responsible AI Governance & Evidence Integrity Framework — Version 2.0 (release candidate)**  
+**AQ’S CORNER LLC | Responsible AI Governance & Evidence Integrity Framework — Version 2.0**  
 Developed by Aqueelah Emanuel · [aqscorner.com](https://aqscorner.com) · CC BY 4.0 (see repository LICENSE and NOTICE.md)
 
 This crosswalk references **NIST AI RMF 1.0, NIST AI 100-1 (2023)**, not unspecified future versions. NIST AI 600-1 (2024) is supplementary for generative AI. AQ’S CORNER's control IDs, levels, and procedures are independent design choices. The mapping is conceptual, not a claim of complete subcategory coverage, equivalence, audit certification, or NIST endorsement.

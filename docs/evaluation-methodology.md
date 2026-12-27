@@ -1,6 +1,6 @@
 # Evaluation methodology: decide, test, record, repeat
 
-**AQ’S CORNER LLC | Responsible AI Governance & Evidence Integrity Framework — Version 2.0 (release candidate)**  
+**AQ’S CORNER LLC | Responsible AI Governance & Evidence Integrity Framework — Version 2.0**  
 Developed by Aqueelah Emanuel · [aqscorner.com](https://aqscorner.com) · CC BY 4.0 (see repository LICENSE and NOTICE.md)
 
 A test is like checking that a pencil writes before relying on it. In an AI system, we also check uncomfortable and unexpected conditions, not just the easy example.

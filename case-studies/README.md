@@ -1,6 +1,6 @@
 # Our research story: from lived questions to governance controls
 
-**AQ’S CORNER LLC | Responsible AI Governance & Evidence Integrity Framework — Version 2.0 (release candidate)**  
+**AQ’S CORNER LLC | Responsible AI Governance & Evidence Integrity Framework — Version 2.0**  
 Developed by Aqueelah Emanuel · [aqscorner.com](https://aqscorner.com) · CC BY 4.0 (see repository LICENSE and NOTICE.md)
 
 The framework grew from real questions Aqueelah Emanuel asked about AI use and from independent research at AQ’S CORNER LLC. The articles tell the story: why the question mattered, what prompted an investigation, and why people and organizations should care. The repositories document methods, evidence, limitations and, where available, reproducibility.

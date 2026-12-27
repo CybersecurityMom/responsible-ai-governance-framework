@@ -1,6 +1,6 @@
 # Control catalog: 24 testable safeguards
 
-**AQ’S CORNER LLC | Responsible AI Governance & Evidence Integrity Framework — Version 2.0 (release candidate)**  
+**AQ’S CORNER LLC | Responsible AI Governance & Evidence Integrity Framework — Version 2.0**  
 Developed by Aqueelah Emanuel · [aqscorner.com](https://aqscorner.com) · CC BY 4.0 (see repository LICENSE and NOTICE.md)
 
 A control is a safeguard. A test asks whether it works. Evidence shows what happened. The catalog below gives a simple explanation first and a technical implementation and validation procedure next. This is a baseline, not an exhaustive list of every sector-specific control.

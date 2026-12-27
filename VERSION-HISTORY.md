@@ -15,6 +15,6 @@ This chronology uses GitHub commit metadata, not estimated dates. All timestamps
 The author designates the original January framework as Version 1. Earlier development on December 27 produced a [preparatory expansion draft](https://github.com/CybersecurityMom/responsible-ai-governance-framework/commit/d9f821135aa72505292cd3f0aeb87831f269392e) at 2026-12-27T20:41:17Z; that draft was superseded by the correctly numbered Version 2 candidate and was not an official Version 1 release. Version 2 retains the original repository and its published history.
 
 **Version 1 formal release date:** No separately verified GitHub release date is asserted.  
-**Version 2 formal release date:** Pending author approval, merge and release; do not use the candidate commit date as a final release date.
+**Version 2 publication date:** December 27, 2026. The [Version 2 merge record](https://github.com/CybersecurityMom/responsible-ai-governance-framework/pull/2) documents publication to the main branch. The candidate commit time is a development milestone, not the publication time.
 
 See [the changelog](CHANGELOG.md), [Version 2 advancement record](docs/version-2-advancements.md), and [historical Version 1 snapshot](https://github.com/CybersecurityMom/responsible-ai-governance-framework/tree/a71f219b810e461e9f0d963f9ebfc648985717e0).

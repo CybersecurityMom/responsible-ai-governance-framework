@@ -1,6 +1,6 @@
 # Documentation
 
-**AQ’S CORNER LLC | Responsible AI Governance & Evidence Integrity Framework — Version 2.0 (release candidate)**  
+**AQ’S CORNER LLC | Responsible AI Governance & Evidence Integrity Framework — Version 2.0**  
 Developed by Aqueelah Emanuel · [aqscorner.com](https://aqscorner.com) · CC BY 4.0 (see repository LICENSE and NOTICE.md)
 
 Start with the [Quick Start](quick-start.md). Use the [Framework](framework-v2.md) to understand the philosophy, then the [Implementation Handbook](implementation-handbook.md) to put it into practice.

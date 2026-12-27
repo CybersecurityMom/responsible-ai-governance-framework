@@ -1,6 +1,6 @@
 # Risk and harm reporting taxonomy
 
-**AQ’S CORNER LLC | Responsible AI Governance & Evidence Integrity Framework — Version 2.0 (release candidate)**  
+**AQ’S CORNER LLC | Responsible AI Governance & Evidence Integrity Framework — Version 2.0**  
 Developed by Aqueelah Emanuel · [aqscorner.com](https://aqscorner.com) · CC BY 4.0 (see repository LICENSE and NOTICE.md)
 
 The original AQ’S CORNER framework began with a straightforward problem: people need a meaningful way to report bias. A report may describe unfair or harmful behavior without matching a platform's conventional safety-violation categories. Record it, classify it, and assess the evidence rather than dismissing it.

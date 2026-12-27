@@ -1,6 +1,6 @@
 # References and research provenance
 
-**AQ’S CORNER LLC | Responsible AI Governance & Evidence Integrity Framework — Version 2.0 (release candidate)**  
+**AQ’S CORNER LLC | Responsible AI Governance & Evidence Integrity Framework — Version 2.0**  
 Developed by Aqueelah Emanuel · [aqscorner.com](https://aqscorner.com) · CC BY 4.0 (see repository LICENSE and NOTICE.md)
 
 ## External guidance
@@ -9,7 +9,7 @@ Developed by Aqueelah Emanuel · [aqscorner.com](https://aqscorner.com) · CC BY
 - OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications v2.0 (2025)*. [Official versioned publication](https://genai.owasp.org/download/43299/) and [LLM06:2025 Excessive Agency](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/) — illustrative security risks relevant to agent controls.
 - Creative Commons. [CC BY 4.0 legal code](https://creativecommons.org/licenses/by/4.0/legalcode) — the existing license.
 
-These sources were reviewed for scope and version in preparing the release candidate. They are references, not incorporated as full reproductions. Their authors and separate rights remain unchanged.
+These sources were reviewed for scope and version in preparing Version 2.0. They are references, not incorporated as full reproductions. Their authors and separate rights remain unchanged.
 
 ## AQ’S CORNER LLC
 See [research foundation and companion articles](../case-studies/README.md). The original framework's [open letter on representational bias reporting](https://aqscorner.com/2026/01/05/an-open-letter-on-representational-bias-reporting-in-ai-systems/) and [Responsible AI Evaluation Toolkit](https://github.com/CybersecurityMom/responsible-ai-evaluation) remain foundational.

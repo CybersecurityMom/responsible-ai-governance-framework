@@ -1,12 +1,12 @@
 # What's new in Version 2? The advancement record
 
-**AQ’S CORNER LLC | Responsible AI Governance & Evidence Integrity Framework — Version 2.0 (release candidate)**  
+**AQ’S CORNER LLC | Responsible AI Governance & Evidence Integrity Framework — Version 2.0**  
 Developed by Aqueelah Emanuel · [aqscorner.com](https://aqscorner.com) · CC BY 4.0 (see repository LICENSE and NOTICE.md)
 
 Version 1 asked a vital governance question: how can organizations address bias that people have no clear way to report and track? Version 2 builds on that question with a broader operating model for AI accountability. It is a major update informed by AQ’S CORNER LLC's independent AI safety evaluations, software testing, cybersecurity and education work.
 
 **Version 1:** [Preserved original framework](https://github.com/CybersecurityMom/responsible-ai-governance-framework/tree/a71f219b810e461e9f0d963f9ebfc648985717e0), January 8, 2026, designated Version 1 by the author.  
-**Version 2.0:** Release candidate (2.0.0-rc.1), December 27, 2026, pending author review. See [the verified timestamp record](../VERSION-HISTORY.md).
+**Version 2.0:** Published Version 2.0 (2.0.0), December 27, 2026. See [the verified timestamp record](../VERSION-HISTORY.md).
 
 ## What we kept and advanced
 

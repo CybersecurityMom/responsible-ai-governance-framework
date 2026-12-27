@@ -1,6 +1,6 @@
 # Escalation, remediation and verified closure
 
-**AQ’S CORNER LLC | Responsible AI Governance & Evidence Integrity Framework — Version 2.0 (release candidate)**  
+**AQ’S CORNER LLC | Responsible AI Governance & Evidence Integrity Framework — Version 2.0**  
 Developed by Aqueelah Emanuel · [aqscorner.com](https://aqscorner.com) · CC BY 4.0 (see repository LICENSE and NOTICE.md)
 
 Someone reports an issue. It must not disappear into a generic feedback button. Use a traceable case ID and a process people can understand.

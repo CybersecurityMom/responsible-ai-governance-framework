@@ -1,4 +1,4 @@
-"""AQ’S CORNER LLC | Version 2.0 release candidate | CC BY 4.0.
+"""AQ’S CORNER LLC | Version 2.0 | CC BY 4.0.
 Educational in-memory simulation; no API, AI model, real records, or network.
 Do not deploy as an authorization service.
 """

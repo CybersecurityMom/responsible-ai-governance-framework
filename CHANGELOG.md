@@ -1,8 +1,8 @@
 # Changelog
 
-## 2.0.0-rc.1 — 2026-12-27 (release candidate)
+## 2.0.0 — 2026-12-27
 
-First correctly numbered Version 2 candidate commit: 2026-12-27T20:44:33Z (3:44:33 PM EST). This is not a final release date. See [version history and timestamps](VERSION-HISTORY.md).
+First correctly numbered Version 2 candidate commit: 2026-12-27T20:44:33Z (3:44:33 PM EST). The publication milestone is recorded separately in the version history. See [version history and timestamps](VERSION-HISTORY.md).
 
 Version 2 is a major advancement of the original Version 1 framework, not the first release. For a specific before-and-after comparison, read the [Version 2 advancement record](docs/version-2-advancements.md).
 
@@ -25,7 +25,7 @@ Version 2 is a major advancement of the original Version 1 framework, not the fi
 - Original LICENSE file (CC BY 4.0), authorship, open letter, evaluation toolkit links, original framework's published history, and linked research's separate licensing.
 
 ### Validation and limitation
-All 12 synthetic demonstration tests passed in development. These tests do not establish production control effectiveness or cross-industry validation. This is a release candidate for author review and organizational pilots, not a certification scheme or claim of compliance.
+All 12 synthetic demonstration tests passed in development. These tests do not establish production control effectiveness or cross-industry validation. This framework is available for adoption and future organizational pilots, not a certification scheme or claim of compliance.
 
 ## Version 1 — original foundation (2026-01-08)
 

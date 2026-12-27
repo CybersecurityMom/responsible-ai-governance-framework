@@ -1,6 +1,6 @@
 # Risk methodology: what could go wrong?
 
-**AQ’S CORNER LLC | Responsible AI Governance & Evidence Integrity Framework — Version 2.0 (release candidate)**  
+**AQ’S CORNER LLC | Responsible AI Governance & Evidence Integrity Framework — Version 2.0**  
 Developed by Aqueelah Emanuel · [aqscorner.com](https://aqscorner.com) · CC BY 4.0 (see repository LICENSE and NOTICE.md)
 
 A risk is the possibility that something harmful happens. Assess each AI use case and each distinct harm, including harms that may develop slowly or repeatedly. Do not assume that a quiet reporting channel means there is no bias.

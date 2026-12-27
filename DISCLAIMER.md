@@ -1,6 +1,6 @@
 # Scope, limitations and disclaimer
 
-AQ’S CORNER LLC | Version 2.0 release candidate
+AQ’S CORNER LLC | Version 2.0
 
 This framework offers educational, governance and technical implementation guidance. It is not legal advice, a regulatory compliance determination, a certification scheme, or a guarantee that a system is safe, unbiased, secure or accurate. Organizations remain responsible for determining applicable legal, professional, contractual and sector-specific requirements and for validating each AI-enabled use in its context.
 
