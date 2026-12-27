@@ -1,0 +1,1 @@
+"remediation_id","incident_or_finding_id","use_case_id","risk_id","control_ids","severity","observed_failure","verified_cause_or_hypothesis","corrective_action","owner","due_date","acceptance_criteria","before_evidence_ids","retest_ids","after_evidence_ids","regression_result","residual_risk","decision_id","reviewer","closure_reason","status","next_monitoring_date"
