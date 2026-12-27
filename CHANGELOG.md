@@ -2,7 +2,7 @@
 
 ## 2.0.0 — 2026-12-27
 
-First correctly numbered Version 2 candidate commit: 2026-12-27T20:44:33Z (3:44:33 PM EST). The publication milestone is recorded separately in the version history. See [version history and timestamps](VERSION-HISTORY.md).
+First correctly numbered Version 2 candidate commit: 2026-12-27T20:44:33Z (3:44:33 PM EST). Published to main: 2026-12-27T20:48:54Z (3:48:54 PM EST). See [version history and timestamps](VERSION-HISTORY.md).
 
 Version 2 is a major advancement of the original Version 1 framework, not the first release. For a specific before-and-after comparison, read the [Version 2 advancement record](docs/version-2-advancements.md).
 

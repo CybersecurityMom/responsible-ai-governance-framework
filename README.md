@@ -5,7 +5,7 @@
 
 **From responsible AI principles to verifiable accountability.**
 
-**Version history:** Version 1 originated on January 8, 2026 (2:07:42 PM EST); Version 2 development was recorded on December 27, 2026 (3:44:33 PM EST); see the publication milestone in the history. [View exact timestamps and original commits](VERSION-HISTORY.md).
+**Version history:** Version 1 originated on January 8, 2026 (2:07:42 PM EST); Version 2.0 was published to the main repository on December 27, 2026 (3:48:54 PM EST). [View exact timestamps and original commits](VERSION-HISTORY.md).
 
 AI can help people write, learn, make decisions, and get work done. It can also be wrong, reveal private information, treat people unfairly, or take an action it should not take. A responsible organization needs to know what its AI does, who is responsible for it, and how to check that it works as intended.
 
