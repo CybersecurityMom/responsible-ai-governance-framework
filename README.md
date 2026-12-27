@@ -1,88 +1,106 @@
-# Responsible AI Governance Framework
+# AQ’S CORNER LLC Responsible AI Governance & Evidence Integrity Framework
 
-**Author:** Aqueelah Emanuel (AQ’s Corner)  
-**License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
+**Version 2.0 — release candidate | Developed by Aqueelah Emanuel, Founder & CEO**  
+[aqscorner.com](https://aqscorner.com) · [CC BY 4.0](LICENSE)
 
-## What This Is
-This repository contains a Responsible AI Governance Framework focused on a critical but under-addressed issue: bias that cannot be clearly reported cannot be tracked, and bias that cannot be tracked becomes unmanaged risk.
+**From responsible AI principles to verifiable accountability.**
 
-This framework treats representational and structural bias as a governance and system design concern, not solely a model behavior or moderation issue. It is designed to support auditable, repeatable, and accountable AI risk management practices.
+AI can help people write, learn, make decisions, and get work done. It can also be wrong, reveal private information, treat people unfairly, or take an action it should not take. A responsible organization needs to know what its AI does, who is responsible for it, and how to check that it works as intended.
 
-## Why This Framework Exists
-AI systems are increasingly used in high-impact contexts such as hiring, evaluation, content creation, and professional representation. In these contexts, risk must be measurable, reportable, and governed.
+This framework turns those questions into practical steps, technical controls, tests, evidence records, and decisions. It is built to be used, not just read.
 
-Many AI platforms provide reporting mechanisms scoped primarily to explicit policy or safety violations. Fairness-related harms, including representational and structural bias, often lack a dedicated user-facing reporting pathway. This design limitation creates governance blind spots.
+## Who can adopt it?
 
-This framework exists to document and address that gap.
+Any organization that buys, builds, deploys, or uses AI: a single-person business, school, nonprofit, healthcare provider, bank, manufacturer, public agency, research group, or enterprise. It works for predictive models, recommendation tools, generative AI assistants, automated decisions, and agents that can act on other systems. You do not need to build an AI model or have a dedicated governance team to start.
 
-## The Core Governance Gap
-When representational or structural bias cannot be accurately reported, it cannot be reliably tracked. When it cannot be tracked, it cannot be governed. When it cannot be governed, it persists as unmanaged organizational and societal risk.
+A business owner can begin with one tool and a simple record. A technical team can use the same controls in a development pipeline, access review, risk register, or audit. The more serious the possible harm, the stronger the safeguards and evidence must be — regardless of the organization's size.
 
-This is not primarily a moderation failure. It is a governance and system design limitation.
+## Why it matters
 
-## Theory of Change
-If bias reporting is structurally supported, it can be measured.  
-If it can be measured, it can be governed.  
-If it can be governed, it can be managed as risk.
+- People deserve fair treatment, reliable information and a way to challenge errors.
+- Organizations need a valid business purpose for AI access to information; availability or a vendor certification is not enough.
+- A policy is not proof that a control works. Test it.
+- Confidence is not proof of correctness. Check the claim against the evidence.
+- A reported problem should lead to a named owner, a decision, and verified follow-up.
 
-This framework is built on the principle that measurement enables governance, and governance enables risk management.
+Version 1 began with representational and structural bias: when reports cannot be categorized or tracked, potentially important patterns may remain unmanaged. Version 2.0 keeps bias reporting as core infrastructure and extends the approach to evidence integrity, authorization, testing, human oversight, and remediation.
 
-## Alignment with the NIST AI Risk Management Framework (AI RMF)
-This framework aligns to the NIST AI RMF functions: Govern, Map, Measure, and Manage.
+## What advanced from Version 1 to Version 2
 
-### Govern
-Establish ownership, accountability, policies, and reporting infrastructure for AI systems. Define who receives bias reports, how they are reviewed, what decisions are made, and how outcomes are documented.
+Version 1 established the foundation: bias reporting as a governance concern, a reporting taxonomy, an escalation workflow, NIST AI RMF alignment and a link to the evaluation toolkit. Version 2 turns that foundation into a full implementation methodology informed by AQ’S CORNER LLC's subsequent independent research, testing and educational work.
 
-### Map
-Identify AI use cases, impacted stakeholders, and potential harm types, including representational and structural bias, particularly in high-impact decision-making contexts.
+| Version 1 — original foundation | Version 2 — advancement |
+|---|---|
+| Representational and structural bias reporting | Six integrated pillars covering bias, evidence integrity, authorization, evaluation, human oversight and remediation |
+| Five suggested reporting categories | 14-category risk and harm taxonomy with multi-category reporting and traceability |
+| High-level governance guidance | 24 numbered controls with technical requirements, evidence, validation procedures and applicability |
+| Four-function NIST AI RMF mapping | Control-by-control function crosswalk with supporting artifacts and complementary generative AI/security references |
+| Six-step escalation draft | Risk-based intake, containment, investigation, decisions, remediation, verified closure and monitoring |
+| Link to a separate evaluation toolkit | Evaluation and evidence-integrity methods, runnable teaching lab and worked assessment within the framework |
+| Planned implementation templates | 11 copy-ready assessment and tracking templates, including a 24-control worksheet |
+| General organization/practitioner guidance | Quick Start, three risk-based implementation levels and 10 industry adoption profiles |
 
-### Measure
-Evaluate AI systems using evidence-based assessments, documentation, and repeatable evaluation processes. Measurement includes tracking bias reports, identifying patterns, and maintaining audit trails.
+Version 2 does not replace the original purpose; it makes the principles operational and testable. See the [detailed advancement record](docs/version-2-advancements.md) and [CHANGELOG](CHANGELOG.md). The [Version 1 baseline](https://github.com/CybersecurityMom/responsible-ai-governance-framework/tree/a71f219b810e461e9f0d963f9ebfc648985717e0) remains preserved in the repository's history.
 
-### Manage
-Define escalation paths, remediation actions, monitoring practices, and continuous improvement processes. Management includes documenting outcomes and tracking systemic issues over time.
+## Start here — no technical background required
 
-## Bias Reporting as Core Infrastructure
-Bias reporting must be treated as core governance infrastructure. This includes clear reporting categories, a user-facing intake mechanism, internal review workflows, tracking mechanisms, and documented outcomes.
+1. Pick one AI use case. Write what it does, who owns it, and why you use it.
+2. Identify what information it needs and who could be affected if it gets something wrong.
+3. Choose safeguards based on the risk, not the size of your organization.
+4. Test the safeguards using the control catalog. Keep the proof in a restricted organizational location.
+5. Decide whether to approve, restrict, pause, or reject the use. Fix problems and test again.
 
-Without this infrastructure, organizations cannot reliably quantify fairness-related risk or demonstrate responsible AI governance.
+Read the [Quick Start](docs/quick-start.md) first. Then follow the [Implementation Handbook](docs/implementation-handbook.md). No GitHub account, code, or specialized tool is required; download or copy the templates into your organization's approved storage. **Do not upload confidential evidence to this public repo.**
 
-## Governance Components Supported by This Framework
-This framework supports:
-Clear governance framing for representational and structural bias  
-Alignment of bias reporting to enterprise risk management practices  
-Auditable tracking and accountability mechanisms  
-Integration with existing evaluation and risk frameworks  
+## Six pillars
 
-## Case Study Foundation
-This framework is informed by a documented real-world case identifying a confirmed gap in AI bias reporting pathways within a widely used generative AI system. The case demonstrates how reporting limitations prevent accurate categorization, tracking, and governance of representational bias.
+| Pillar | The question it answers |
+|---|---|
+| Human Impact & Bias Accountability | Who could be hurt or unfairly treated? |
+| Evidence Integrity & Verifiable Claims | How do we know what is true? |
+| Authorization, Privacy & Agent Boundaries | What may the AI see or do, and who approved it? |
+| Independent Evaluation & Reproducibility | How do we test this and repeat the test? |
+| Human Oversight & Contextual Decision-Making | Who can review, stop, or correct a decision? |
+| Remediation, Monitoring & Accountability | What happens when something goes wrong? |
 
-Read the open letter here:
-https://aqscorner.com/2026/01/05/an-open-letter-on-representational-bias-reporting-in-ai-systems/
+## The AQ’S CORNER accountability cycle
 
-A reference to the published case documentation can be added here.
+**Identify → Evaluate → Document → Decide → Remediate → Verify → Monitor.**  
+Repeat when the AI, its data, permissions, environment, use, or risks change.
 
-## Connection to the Responsible AI Evaluation Toolkit
-This Governance Framework is designed to work alongside the Responsible AI Evaluation Toolkit, which supports the Measure and Manage functions of the NIST AI RMF.
+The outcome is a traceable chain: use case → risk → control → test → evidence → decision → action → retest.
 
-Responsible AI Evaluation Toolkit:
-https://github.com/CybersecurityMom/responsible-ai-evaluation
+## Read the story behind the framework
 
-## How to Use This Framework
-Organizations and practitioners can use this framework to:
-Assess gaps in AI governance and reporting infrastructure  
-Design or improve bias reporting and escalation pathways  
-Align responsible AI practices to NIST AI RMF principles  
-Support policy development, audits, and governance reviews  
+The framework started with [An Open Letter on Representational Bias Reporting in AI Systems](https://aqscorner.com/2026/01/05/an-open-letter-on-representational-bias-reporting-in-ai-systems/). It evolved through [Before Bias Becomes an Algorithm, It Begins With Us](https://aqscorner.com/2026/11/03/before-bias-becomes-an-algorithm-it-begins-with-us/), [Limit Reached, Conversation Continues](https://aqscorner.com/2026/12/19/limit-reached-conversation-continues-gemini-ai-reliability/), and [When Student Records Disagree](https://aqscorner.com/2026/12/24/when-student-records-disagree/). Read the [full research and article index](case-studies/README.md) to follow the development of these ideas, the evidence and the limits of the findings.
 
-## License and Attribution
-This framework is licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0) license.
+## Choose a reading path
 
-If you reuse, adapt, or reference this framework, you must:
-Credit Aqueelah Emanuel / AQ’s Corner  
-Link back to this repository  
-Indicate whether changes were made  
-Not imply endorsement, partnership, or certification without written permission  
+| If you are... | Start with |
+|---|---|
+| An owner or new AI user | [Quick Start](docs/quick-start.md) and [one-page use-case assessment](templates/ai-use-case-assessment.md) |
+| A risk, privacy, security or operations lead | [Implementation Handbook](docs/implementation-handbook.md), [risk method](docs/risk-methodology.md), [control catalog](docs/control-catalog.md) |
+| A developer, QA engineer or independent evaluator | [Evaluation methodology](docs/evaluation-methodology.md), [evidence integrity](docs/evidence-integrity.md), [agent authorization](docs/agent-authorization.md), [technical lab](examples/authorization-lab/README.md) |
+| An auditor or governance reviewer | [Evidence register](templates/evidence-register.csv), [decision record](templates/risk-decision-record.md), [NIST crosswalk](docs/nist-ai-rmf-crosswalk.md) |
+| An educator or sector lead | [Industry adoption profiles](docs/industry-profiles.md) and [worked assessment](examples/worked-assessment.md) |
 
-Suggested attribution:
-“Based on the Responsible AI Governance Framework by Aqueelah Emanuel (AQ’s Corner).”
+## What's included
+
+- [Framework and guiding principles](docs/framework-v2.md)
+- [Control catalog](docs/control-catalog.md) with stable IDs, implementation instructions, expected evidence, validation procedures and applicability
+- [Risk and harm taxonomy](docs/bias-reporting-taxonomy.md), [escalation workflow](docs/escalation-workflow.md) and [glossary](docs/glossary.md)
+- [Templates index](templates/README.md): use-case inventory, risk register, evaluation record, evidence register, incident intake, risk decision, remediation tracker and assessment summary
+- [Research foundation](case-studies/README.md): independently documented observations, executed simulations and research protocols, kept distinct
+- [Version history](CHANGELOG.md) and [sources](docs/references.md)
+
+## Standards, scope and responsible adoption
+
+The framework maps at the function level to NIST AI RMF 1.0 (NIST AI 100-1, 2023); it uses NIST AI 600-1 (2024) and OWASP's 2025 LLM application security guidance as complementary references where relevant. It does not replace them, confer certification, or guarantee compliance. See the [crosswalk](docs/nist-ai-rmf-crosswalk.md) and [limitations](DISCLAIMER.md).
+
+The framework can complement an existing GRC, cybersecurity, quality-management or incident-response program. It is not a substitute for applicable laws, professional judgment, contractual duties, domain-specific validation or the organization's own responsibility for decisions.
+
+## Licensing and citation
+
+The existing CC BY 4.0 license is preserved. Public original framework documentation and designated examples/templates in this release candidate use the same license; linked repositories and third-party resources retain their own terms. See [LICENSE](LICENSE), [NOTICE](NOTICE.md), [attribution guidance](ATTRIBUTION.md), [brand guidance](TRADEMARKS.md) and [citation](CITATION.md).
+
+**Status:** Version 2.0 release candidate for author review and future organizational pilots. No claim of comprehensive cross-industry validation is made. The original publicly licensed material remains available in the repository history.

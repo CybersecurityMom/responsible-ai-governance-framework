@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you reference this framework, please cite it as below."
+title: "AQ’S CORNER LLC Responsible AI Governance & Evidence Integrity Framework"
+type: software
+authors:
+  - family-names: Emanuel
+    given-names: Aqueelah
+    affiliation: "AQ’S CORNER LLC"
+version: "2.0.0-rc.1"
+repository-code: "https://github.com/CybersecurityMom/responsible-ai-governance-framework"
+url: "https://aqscorner.com"
+license: CC-BY-4.0
+abstract: "Industry-independent, evidence-driven AI governance guidance, technical controls, evaluation methods and implementation templates. Release candidate for review."
