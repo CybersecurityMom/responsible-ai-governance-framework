@@ -7,6 +7,7 @@ Start with the [Quick Start](quick-start.md). Use the [Framework](framework-v2.m
 
 | Document | Purpose |
 |---|---|
+| [Version history](../VERSION-HISTORY.md) | Verified original and updated commit timestamps |
 | [Version 2 advancements](version-2-advancements.md) | Understand the changes from Version 1 |
 | [Risk methodology](risk-methodology.md) | Decide how much oversight is needed |
 | [Control catalog](control-catalog.md) | Implement and check safeguards |

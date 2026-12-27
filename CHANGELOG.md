@@ -2,6 +2,8 @@
 
 ## 2.0.0-rc.1 — 2026-12-27 (release candidate)
 
+First correctly numbered Version 2 candidate commit: 2026-12-27T20:44:33Z (3:44:33 PM EST). This is not a final release date. See [version history and timestamps](VERSION-HISTORY.md).
+
 Version 2 is a major advancement of the original Version 1 framework, not the first release. For a specific before-and-after comparison, read the [Version 2 advancement record](docs/version-2-advancements.md).
 
 ### Advanced from Version 1
@@ -25,6 +27,8 @@ Version 2 is a major advancement of the original Version 1 framework, not the fi
 ### Validation and limitation
 All 12 synthetic demonstration tests passed in development. These tests do not establish production control effectiveness or cross-industry validation. This is a release candidate for author review and organizational pilots, not a certification scheme or claim of compliance.
 
-## Version 1 — original foundation (January 2026)
+## Version 1 — original foundation (2026-01-08)
+
+Initial framework commit: 2026-01-08T19:07:42Z (2:07:42 PM EST). The last recorded baseline update: 2026-01-08T19:22:54Z (2:22:54 PM EST).
 
 The original public Responsible AI Governance Framework: representational/structural bias reporting, NIST AI RMF functions, five proposed report categories, six-step escalation draft, original open letter and link to the Responsible AI Evaluation Toolkit. The author identifies this baseline as Version 1; its original recorded contents and license are preserved in the [historical repository snapshot](https://github.com/CybersecurityMom/responsible-ai-governance-framework/tree/a71f219b810e461e9f0d963f9ebfc648985717e0). No new historical release tag is asserted.
